@@ -2,13 +2,13 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="WIST — минималистичный браузер для Windows 10 и 11. Вертикальные вкладки, настройка интерфейса и встроенная проверка обновлений.">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="WIST — браузер для Windows 10 и 11 с настраиваемым расположением панелей, гибким оформлением и встроенными инструментами.">
 <meta name="theme-color" content="#050505">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="WIST Browser">
 <meta property="og:title" content="WIST — минималистичный браузер для Windows">
-<meta property="og:description" content="Лёгкий браузер для Windows с вертикальными вкладками и настраиваемым интерфейсом.">
+<meta property="og:description" content="Браузер для Windows с настраиваемыми панелями, темами и инструментами для повседневной работы.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <title>WIST — минималистичный браузер для Windows</title>
@@ -284,10 +284,10 @@ footer{border-top:1px solid var(--line); padding:26px 0 34px; color:var(--lo); f
   <section class="hero" style="border-top:0">
     <div class="wrap">
       <div class="kicker"><b></b> Windows 10 / 11 · x64 · Rust + WebView2</div>
-      <h1>Браузер для тех, кто ценит <em>тишину</em> и минимализм</h1>
+      <h1>Браузер для тех, кто ценит <em>контроль</em> и минимализм</h1>
       <p class="sub">
-        WIST — лёгкий браузер на Rust с вертикальными вкладками, тёмным интерфейсом и гибкой кастомизацией.
-        Без лишних действий и встроенной рекламы. Проверка обновлений — через GitHub; сайты загружаются напрямую в браузере.
+        WIST — браузер на Rust и WebView2 с настраиваемым расположением вкладок и закладок: сбоку или сверху.
+        Меняй тему, акцентные цвета, фон, шрифт и расположение элементов интерфейса. Без встроенной рекламы; новые версии и загрузки доступны на GitHub Releases.
       </p>
       <div class="hero-actions">
         <a class="btn primary" href="https://github.com/WiisTTeria/wist/releases" target="_blank" rel="noopener noreferrer">Скачать для Windows <span class="arrow">↓</span></a>
@@ -299,7 +299,7 @@ footer{border-top:1px solid var(--line); padding:26px 0 34px; color:var(--lo); f
 
   <section class="preview" style="border-top:0; padding-top:0">
     <div class="wrap">
-      <div class="browser-frame" aria-label="Мокап интерфейса WIST">
+      <div class="browser-frame" aria-label="Пример бокового расположения панелей WIST">
         <aside class="mock-left">
           <svg class="mark" viewBox="0 0 1024 1024" aria-hidden="true">
             <path d="M 159 373 L 238 373 Q 256 373 266 388 L 360 520 L 311 587 L 159 373 Z" fill="#d71921"/>
@@ -359,7 +359,7 @@ footer{border-top:1px solid var(--line); padding:26px 0 34px; color:var(--lo); f
           <div class="sec-label">01 · Анти-фичи</div>
           <h2>Списка возможностей нет. И это фича</h2>
         </div>
-        <div class="sec-desc">Мы удалили пафосный список из 50 галочек. WIST просто открывает сайты, экономит память и не мешает.</div>
+        <div class="sec-desc">Мы удалили пафосный список из 50 галочек. WIST открывает сайты и даёт настроить интерфейс под себя, не перегружая его лишними элементами.</div>
       </div>
 
       <div class="grid">
@@ -389,7 +389,7 @@ footer{border-top:1px solid var(--line); padding:26px 0 34px; color:var(--lo); f
           <div class="sec-label">02 · Внешний вид</div>
           <h2>Выбери свой акцент</h2>
         </div>
-        <div class="sec-desc">Это небольшая интерактивная демонстрация: переключи тему и цвет акцента. В самом WIST настроек ещё больше.</div>
+        <div class="sec-desc">Это интерактивная демонстрация оформления сайта. В WIST дополнительно доступны темы, цвета и градиенты, шрифты, фон, расположение панелей и настройка значков стартовой страницы.</div>
       </div>
 
       <div class="look-tools">
@@ -411,14 +411,14 @@ footer{border-top:1px solid var(--line); padding:26px 0 34px; color:var(--lo); f
           <div class="sec-label">03 · Windows</div>
           <h2>Установка WIST</h2>
         </div>
-        <div class="sec-desc">Сборка для Windows 10/11 (64-bit). Последняя версия и установщик доступны на GitHub Releases.</div>
+        <div class="sec-desc">Сборка для Windows 10/11 (64-bit). Установщик и актуальная версия доступны на GitHub Releases. Для установки потребуются права администратора.</div>
       </div>
 
       <div class="install-grid">
         <div class="panel">
           <ol class="steps">
             <li><span class="num">1</span><span>Нажми «Скачать для Windows» — откроется страница релиза, где можно скачать установщик <b>.exe</b>.</span></li>
-            <li><span class="num">2</span><span>Запусти установщик. Если нужно, он сам поставит WebView2 Runtime.</span></li>
+            <li><span class="num">2</span><span>Запусти установщик от имени администратора. Он проверит наличие WebView2 Runtime и при необходимости запустит его установку.</span></li>
             <li><span class="num">3</span><span>Открой WIST. Настройки, история и закладки сохраняются на твоём ПК.</span></li>
           </ol>
           <div class="warn">
